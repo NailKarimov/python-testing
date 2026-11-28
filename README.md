@@ -18,6 +18,8 @@ Click these links: opening an `.html` file in the file list shows its source cod
 API, contract, property-based, integration, security and load tests **in Python**. They run against a Bookshop
 API of our own, written with FastAPI and SQLite.
 
+## At a glance
+
 | | |
 | --- | --- |
 | **System under test** | own Bookshop API (`services/bookshop`): catalogue, customers with signed tokens, orders with coupons and stock |
